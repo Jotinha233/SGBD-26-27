@@ -1,0 +1,108 @@
+h1 { color: navy; }
+h3 { color: navy; }
+
+.obrigatorio::after {
+  content: "*";
+  color: rgb(252, 115, 115);
+  font-size: 25px;
+}
+
+/*escrever nome do item*/
+input[type="text"] {
+  width: 150px;
+  height: 26px;
+  background-color: navy;
+  color: white;
+  text-align: center;
+  text-transform: lowercase;
+  padding: 1px;
+  cursor: pointer;
+}
+
+/*botão inserir*/
+input[type="submit"] {
+  width: 100px;
+  height: 30px;
+  background-color: navy;
+  color: white;
+  cursor: pointer;
+}
+input[type="submit"]:hover {
+  background-color: #2e4686;
+}
+
+table {
+  border-collapse: collapse;
+  width: 100%;
+  text-align: center;
+}
+th {
+  /*titulo de cada coluna*/
+  background-color: #2e4686;
+  color: white;
+  position: sticky;
+  top: 0;
+}
+td, th { 
+  border: 1px solid #ccc; 
+  padding: 6px; 
+}
+tr:hover td {
+  background-color: #eef1fb;
+}
+
+/*tabela importação de valores para clicar na lionha inteirae it para o nome*/
+#tabela tr {
+  position: relative;
+}
+#tabela td:first-child a::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+}
+#tabela tr:hover td{
+  background-color: #9f9fd4;
+}
+
+/*radio*/
+.opcao input {
+  opacity: 0;
+}
+.opcao span {
+  display: inline-block;
+  width: 150px;
+  padding: 5px;
+  text-align: center;
+  border: 1px solid gray;
+  cursor: pointer;
+}
+.opcao input:checked + span {
+  background-color: navy;
+  border-color: navy;
+  color: #ffffff;
+}
+.opcao:hover span {
+  background-color: #8282ca;
+}
+
+select {
+  width: 150px;
+  height: 30px;
+  background-color: navy;
+  color: white;
+  text-align: center;
+  padding: 5px;
+  border-radius: 6px;
+  cursor: pointer
+}
+select:hover {
+  background-color: #3939ee;
+  color: white;
+}
+
+option {
+  background-color: navy;
+  color: #9debf5;
+  font-weight: bold;
+  padding: 5px;
+}

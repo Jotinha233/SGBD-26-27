@@ -1,0 +1,156 @@
+/* css Manuel Dória */
+
+/* subtítulos */
+h3 {
+    margin-top: 25px;
+    margin-bottom: 10px;
+}
+
+/* formulários */
+form {
+    background-color: #ffffff;
+    border: 1px solid #e5e7eb;
+    padding: 15px;
+    margin-bottom: 10px;
+}
+
+/* espaço entre os textos dentro dos formulários */
+form p {
+    margin-top: 15px;
+}
+
+/* caixas de texto */
+input[type=text] {
+    padding: 6px;
+    margin-right: 10px;
+}
+
+/* listas de escolha (selectbox) */
+select {
+    padding: 6px;
+}
+
+/* tabelas da pesquisa com as colunas alinhadas umas com as outras */
+.escolha {
+    table-layout: fixed;
+}
+
+.escolha th:first-child {
+    width: 40%;
+}
+
+/* resultado da pesquisa: linhas mais baixas */
+.resultado th,
+.resultado td {
+    padding: 8px 14px;
+}
+
+/* sem as linhas alternadas do style.css (aqui as cores vêm das classes crianca, item e titulos) */
+.resultado tbody tr:nth-child(even),
+.resultado tbody tr:hover,
+.resultado tbody tr:nth-child(even):hover {
+    background-color: transparent;
+}
+
+/* a linha de cada criança fica destacada dos seus registos, com uma risca por cima a separar das outras */
+.resultado .crianca td {
+    background-color: #eff6ff;
+    font-weight: 600;
+    color: #1f2937;
+    border-top: 2px solid #93c5fd;
+}
+
+/* linha do nome do item e linha dos títulos dos subitens: cinzento leve, sem a risca azul grossa */
+.resultado .item td,
+.resultado .titulos th {
+    background-color: #f3f4f6;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+/* a 1.ª célula (vazia) dessas linhas fica branca, para os registos parecerem "recolhidos" debaixo da criança */
+.resultado .item td:first-child,
+.resultado .titulos td:first-child {
+    background-color: #ffffff;
+}
+
+/* ligação do Excel com aspeto de botão */
+.exportar {
+    display: inline-block;
+    margin-top: 10px;
+    background-color: #15803d;
+    color: white;
+    padding: 7px 14px;
+    text-decoration: none;
+}
+
+.exportar:hover {
+    background-color: #166534;
+}
+
+/* botões */
+input[type=submit] {
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    padding: 7px 14px;
+    cursor: pointer;
+}
+
+/* botão com o rato por cima */
+input[type=submit]:hover {
+    background-color: #1d4ed8;
+}
+
+/* listas com espaço à esquerda */
+ul {
+    padding-left: 20px;
+}
+
+/* células clicáveis (pesquisa e valores permitidos) */
+.celula {
+    padding: 0;
+    position: relative;
+    cursor: pointer;
+}
+
+/* a caixinha ou a ligação enche a célula */
+.celula label,
+.celula a {
+    display: block;
+    padding: 14px 16px;
+    cursor: pointer;
+}
+
+/* capa invisível da ligação por cima da célula toda */
+.celula a::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+}
+
+/* célula com o rato por cima */
+.celula:hover {
+    background-color: #e5e7eb;
+}
+
+/* célula com a caixinha marcada */
+.celula:has(input:checked) {
+    background-color: #bfdbfe;
+}
+
+/* mensagens de erro */
+.erro {
+    color: #b91c1c;
+    font-weight: bold;
+    margin: 10px 0;
+}
+
+/* mensagens de sucesso */
+.sucesso {
+    color: #15803d;
+    font-weight: bold;
+    margin: 10px 0;
+}

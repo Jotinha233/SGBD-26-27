@@ -1,0 +1,22 @@
+.site-footer {
+    margin-top: 40px;
+    padding: 20px 40px;
+
+    background-color: #ffffff;
+
+    border-top: 1px solid #dddddd;
+
+    text-align: center;
+}
+
+.site-footer p {
+    font-size: 14px;
+    color: #6b7280;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+    .site-footer {
+        padding: 18px 20px;
+    }
+}

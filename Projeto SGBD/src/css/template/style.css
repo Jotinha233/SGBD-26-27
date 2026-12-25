@@ -1,0 +1,111 @@
+/* Reset básico */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* Página */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f5f6f8;
+    color: #222;
+
+    min-height: 100vh;
+
+    display: flex;
+    flex-direction: column;
+}
+
+/* Conteúdo principal */
+.main-content {
+    flex: 1;
+    padding: 30px 40px;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+    .main-content {
+        padding: 20px;
+    }
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+
+    background-color: #ffffff;
+
+    border: 1px solid #e5e7eb;
+
+    font-size: 14px;
+}
+
+/* Cabeçalho */
+thead {
+    background-color: #eff6ff;
+}
+
+th {
+    padding: 14px 16px;
+
+    text-align: left;
+    vertical-align: middle;
+
+    font-weight: 600;
+
+    color: #1f2937;
+
+    border-bottom: 2px solid #2563eb;
+    border-right: 1px solid #dbeafe;
+}
+
+/* Células */
+td {
+    padding: 14px 16px;
+
+    vertical-align: middle;
+
+    color: #4b5563;
+
+    border-bottom: 1px solid #e5e7eb;
+    border-right: 1px solid #e5e7eb;
+}
+
+/* Remove a linha direita da última coluna */
+th:last-child,
+td:last-child {
+    border-right: none;
+}
+
+/* Última linha */
+tbody tr:last-child td {
+    border-bottom: none;
+}
+
+/* Hover */
+tbody tr:hover {
+    background-color: #f9fafb;
+}
+
+/* Linhas alternadas */
+tbody tr:nth-child(even) {
+    background-color: #f9fafb;
+}
+
+tbody tr:nth-child(even):hover {
+    background-color: #f3f4f6;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+    table {
+        font-size: 13px;
+    }
+
+    th,
+    td {
+        padding: 10px 12px;
+    }
+}
